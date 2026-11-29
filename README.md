@@ -1,3 +1,12 @@
+# V2.0.1 快取與版本修正
+
+- 頂端標示 V2.0.1，系統資訊也同步更新。
+- JS/CSS 版本化、Service Worker 更新檢查、網路優先並略過 HTTP 快取；離線仍可使用已快取資源。
+- 保留原有 localStorage 資料與創意實驗室功能。
+- 請將 ZIP 內全部檔案覆蓋至 GitHub Pages 使用的來源根目錄，確認 Actions 部署成功。
+- 若仍為舊畫面：F12 → Application → Service Workers → Unregister（或勾選 Bypass for network），再 Ctrl+Shift+R。必要時只刪除本 App 的 Cache Storage（restaurant-demo-*），不要清除 Local Storage。
+- 首頁主廣告下方、更多選單第一項應出現麥麥創意實驗室。
+
 # 餐飲 App 高擬真研究原型 v1.0.0
 
 **非官方、僅供介面研究與新功能測試。** 無帳號登入、無正式會員、無實際訂單或付款，不產生可核銷 QR Code，不收集個人資料。請僅使用虛構測試地址。

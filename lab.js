@@ -1,4 +1,4 @@
-import {ingredients,groups,rules,checkpoints,pilotStores} from './lab-data.js';
+import {ingredients,groups,rules,checkpoints,pilotStores} from './lab-data.js?v=2.0.1';
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const by=id=>ingredients.find(x=>x.id===id);
 const key=ids=>[...ids].sort().join(',');
